@@ -1,0 +1,18 @@
+{
+  "name": "ai-landing-page-builder",
+  "displayName": "AI Landing Page Builder - Architect high-converting landing page copy, wireframes, and responsive HTML/Tailwind code | Thiết kế bố cục, nội dung thuyết phục và mã giao diện Landing Page chuyển đổi cao",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-landing-page-builder",
+  "homepage": "https://github.com/vbc-official/ai-landing-page-builder",
+  "description": "Architect high-converting landing page copy, wireframes, and responsive HTML/Tailwind code. Thiết kế bố cục, nội dung thuyết phục và mã giao diện Landing Page chuyển đổi cao. Target: Founders, Marketers, Developers / Chủ doanh nghiệp, Marketer.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "English:",
+    "Building a new SaaS, digital product, service, or e-commerce landing page from scratch",
+    "Rewriting an underperforming hero section, value proposition, or pricing/FAQ block to lift conversion rate"
+  ]
+}
