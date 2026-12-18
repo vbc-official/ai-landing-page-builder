@@ -1,7 +1,7 @@
 ---
 name: ai-landing-page-builder
 description: >-
-  Use when applying AI Landing Page Builder: Architect high-converting landing page copy, wireframes, and responsive HTML/Tailwind code. Thiết kế bố cục, nội dung thuyết phục và mã giao diện Landing Page chuyển đổi cao.
+  Use when you need to architect high-converting landing page copy, wireframes, and responsive HTML/Tailwind code | Kích hoạt khi cần thiết kế bố cục, nội dung thuyết phục và mã giao diện Landing Page chuyển đổi cao.
 ---
 
 # AI Landing Page Builder
