@@ -1,12 +1,7 @@
 ---
 name: ai-landing-page-builder
-description: Architect high-converting landing page copy, wireframes, and responsive HTML/Tailwind code. Thiết kế bố cục, nội dung thuyết phục và mã giao diện Landing Page chuyển đổi cao.
-metadata:
-  title: "AI Landing Page Builder"
-  group: "Global Bilingual"
-  target_users: "Founders, Marketers, Developers / Chủ doanh nghiệp, Marketer"
-  menu_categories: ["Marketing", "Development", "E-commerce"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Landing Page Builder: Architect high-converting landing page copy, wireframes, and responsive HTML/Tailwind code. Thiết kế bố cục, nội dung thuyết phục và mã giao diện Landing Page chuyển đổi cao.
 ---
 
 # AI Landing Page Builder
